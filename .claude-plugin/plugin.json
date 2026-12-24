@@ -1,6 +1,6 @@
 {
   "name": "quiet-presence",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Shows what you're doing in Claude Code on your Discord profile. Private by default: no project names or links unless you turn them on.",
   "author": { "name": "vfffs" },
   "license": "MIT",

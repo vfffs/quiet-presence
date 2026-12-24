@@ -206,9 +206,13 @@ describe('the helper', () => {
     expect(argv[0]).toBe('node')
     expect(argv[1]).toBe('--permission')
     expect(argv.filter(one => one.startsWith('--allow'))).toHaveLength(1)
-    expect(argv[2]).toMatch(/^--allow-fs-read=.*quiet-presence[\\/]bridge$/)
+    // It may read one folder, the one it is in. The plugin's own folder can have
+    // any name: Claude Code names an installed one for its version.
+    const readable = (argv[2] ?? '').replace('--allow-fs-read=', '')
+    expect(cwd).toMatch(/^([A-Za-z]:)?[\\/]/)
+    expect([`${cwd}/bridge`, `${cwd}\\bridge`]).toContain(readable)
+    expect([`${readable}/main.mjs`, `${readable}\\main.mjs`]).toContain(argv[3])
     expect(argv.at(-1)).toBe(APP)
-    expect(cwd).toMatch(/quiet-presence$/)
     expect(env).toEqual({ NODE_OPTIONS: '' })
   })
 

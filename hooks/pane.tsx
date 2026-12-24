@@ -65,7 +65,10 @@ export async function drawPane($: EngineInterface, e: RenderInput<'Pane'>, prese
           <Text>
             1. Open <WebLink href={PORTAL} label="Discord’s developer page" /> and choose New Application.
           </Text>
-          <Text>2. Name it what friends should read after “Playing”, such as Claude Code.</Text>
+          <Text>
+            2. Name it what friends should read after “Playing”, such as Vibe Coding. Discord refuses names with
+            “Claude” in them.
+          </Text>
           <Text>3. Copy its Application ID and paste it here.</Text>
         </Box>
         <Input

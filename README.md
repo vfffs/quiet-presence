@@ -31,9 +31,11 @@ In the desktop app, click **+** next to the prompt box, then **Plugins**. Choose
 Discord shows activity under an application, so you need one of your own. It's free.
 
 1. Open <https://discord.com/developers/applications> and choose **New Application**.
-2. Name it what friends should read after "Playing", such as Claude Code. You can add `art/app.png` as its icon.
+2. Name it what friends should read after "Playing", such as Vibe Coding. Discord refuses names with "Claude" in them. You can add `art/app.png` as its icon.
 3. Copy the **Application ID** from its General Information page.
 4. Type `/presence` in Claude Code and paste the ID.
+
+To have the card mention Claude, add a line of your own: `/presence say with Claude`.
 
 You need the Discord desktop app and Node.js 22.13 or newer. Until you add an ID, no process runs and nothing is sent. So far it has been tested on Windows 11 with Node.js 22 only.
 
