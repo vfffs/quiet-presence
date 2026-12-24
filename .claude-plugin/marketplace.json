@@ -1,0 +1,6 @@
+{
+  "name": "quiet-presence",
+  "description": "Shows what you're doing in Claude Code on your Discord profile. Private by default.",
+  "owner": { "name": "vfffs" },
+  "plugins": [{ "name": "quiet-presence", "source": "./" }]
+}
